@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en" data-mode="dark" data-color="mono">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Leoonix — tech content creator. About me, my projects and the devices I use every day.">
+  <title>About me</title>
+  <meta name="theme-color" content="#121212">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+
+  <!-- Apply saved / system theme before first paint -->
+  <script>
+    (function () {
+      try {
+        var d = document.documentElement;
+        var mode = localStorage.getItem('bio-mode') ||
+          (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        d.dataset.mode = mode;
+        d.dataset.color = localStorage.getItem('bio-color') || 'mono';
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google fonts: Roboto Flex (UI), Anybody (expressive display), Space Mono (digits), Material Symbols (icons) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,50..150,100..900;1,50..150,100..900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="collage">
+
+    <!-- ───────── Navigation "phone" ───────── -->
+    <aside class="card nav-card pop" style="--i:0">
+      <div class="statusbar" aria-hidden="true">
+        <span class="sb-time" id="sbTime">9:30</span>
+        <span class="notch"></span>
+        <span class="sb-icons">
+          <span class="ms">signal_cellular_alt</span>
+          <span class="ms">wifi</span>
+          <span class="ms">battery_full</span>
+        </span>
+      </div>
+
+      <div class="profile">
+        <img class="avatar" src="avatar.jpg" alt="Leoonix profile picture" width="72" height="72" fetchpriority="high" decoding="async">
+        <div>
+          <h1 class="name" id="siteName">Leoonix</h1>
+          <p class="tagline">Tech content creator &bull; He/him</p>
+        </div>
+      </div>
+
+      <nav class="menu" id="menu" role="tablist" aria-label="Sections">
+        <span class="indicator" id="indicator" aria-hidden="true"></span>
+        <a href="#about" role="tab" data-target="about" id="tab-about" aria-controls="panel-about">
+          <span class="mi"><span class="ms">person</span></span><span class="mt"><span class="label">About me</span><small>Who I am &amp; what I'm into</small></span>
+        </a>
+        <a href="#projects" role="tab" data-target="projects" id="tab-projects" aria-controls="panel-projects">
+          <span class="mi"><span class="ms">rocket_launch</span></span><span class="mt"><span class="label">My projects</span><small>Things I've built</small></span>
+        </a>
+        <a href="#daily" role="tab" data-target="daily" id="tab-daily" aria-controls="panel-daily">
+          <span class="mi"><span class="ms">bolt</span></span><span class="mt"><span class="label">Daily tech</span><small>Devices I use every day</small></span>
+        </a>
+      </nav>
+
+      <!-- ✏️ Swap in your real profile URLs -->
+      <div class="socials" aria-label="Social links">
+        <a class="social" href="https://www.youtube.com/@Leooonix" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+        <a class="social" href="https://www.tiktok.com/@leoonixtech" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+        </a>
+        <a class="social" href="https://github.com/Leoonixtech" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+      </div>
+
+      <div class="gesture-bar" aria-hidden="true"></div>
+    </aside>
+
+    <!-- ───────── Stage (the 3 submenus) ───────── -->
+    <main class="card stage pop" style="--i:1">
+
+      <!-- About me -->
+      <section class="panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" data-title="About me">
+        <h2 class="display rise" style="--i:0">About<br>me</h2>
+        <p class="lead rise" style="--i:1">
+          Hey! My name is Leo and I make tech content on social media.<br>
+          Here you'll find all things me related, plus some quick links to my recent projects.
+        </p>
+
+        <div class="menu-group">
+          <div class="menu-head rise" style="--i:2">What I'm into</div>
+          <ul class="list">
+            <li class="item rise" style="--i:3">
+              <span class="ico"><span class="ms">smartphone</span></span>
+              <span class="txt"><b>Phones</b><small>Collecting, testing and comparing them</small></span>
+            </li>
+            <li class="item rise" style="--i:4">
+              <span class="ico"><span class="ms">sports_esports</span></span>
+              <span class="txt"><b>Consoles</b><small>Gaming hardware old and new</small></span>
+            </li>
+            <li class="item rise" style="--i:5">
+              <span class="ico"><span class="ms">laptop</span></span>
+              <span class="txt"><b>Computers</b><small>Hardware and software</small></span>
+            </li>
+            <li class="item rise" style="--i:6">
+              <span class="ico"><span class="ms">code</span></span>
+              <span class="txt"><b>Custom ROMs</b><small>Pixelbuilds is my fav rn</small></span>
+            </li>
+            <li class="item rise" style="--i:7">
+              <span class="ico"><svg class="svg-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M6 7H18A2.5 2.5 0 0 1 20.5 9.5H21A2 2 0 0 1 23 11.5V14.6A2 2 0 0 1 21 16.6H16.6C15.6 16.6 15.2 15 14.3 15H9.7C8.8 15 8.4 16.6 7.4 16.6H3A2 2 0 0 1 1 14.6V11.5A2 2 0 0 1 3 9.5H3.5A2.5 2.5 0 0 1 6 7ZM8.35 10.7H15.65A1.15 1.15 0 0 1 15.65 13H8.35A1.15 1.15 0 0 1 8.35 10.7Z"/></svg></span>
+              <span class="txt"><b>VR gaming</b><small>Beat Saber and SteamVR</small></span>
+            </li>
+            <li class="item rise" style="--i:8">
+              <span class="ico"><span class="ms">lock_open</span></span>
+              <span class="txt"><b>Jailbreaks</b><small>Opening up locked devices</small></span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- My projects -->
+      <section class="panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" data-title="My projects">
+        <h2 class="display rise" style="--i:0">My projects</h2>
+        <p class="lead rise" style="--i:1">Some of my public projects on GitHub.</p>
+
+        <ul class="projects">
+          <li class="proj rise" style="--i:2">
+            <img class="proj-bg" loading="lazy" decoding="async" src="naranja.jpg" alt="Screenshots of the Naranja emulation frontend">
+            <div class="proj-body">
+              <div class="proj-text">
+                <h3>Naranja</h3>
+                <p>Modern and immersive emulation frontend designed for Android.</p>
+              </div>
+              <a class="btn" href="https://github.com/Leoonixtech/Naranja" target="_blank" rel="noopener">Github<span class="ms">north_east</span></a>
+            </div>
+          </li>
+
+          <li class="proj rise" style="--i:3">
+            <img class="proj-bg" loading="lazy" decoding="async" src="akitaroms.jpg" alt="Screenshot of the Akitaroms custom ROM database">
+            <div class="proj-body">
+              <div class="proj-text">
+                <h3>Akitaroms</h3>
+                <p>Pixel 8a custom ROM database.</p>
+              </div>
+              <a class="btn" href="https://github.com/Leoonixtech/akitaroms" target="_blank" rel="noopener">Github<span class="ms">north_east</span></a>
+            </div>
+          </li>
+
+          <li class="proj no-img rise" style="--i:4">
+            <span class="ms proj-deco" aria-hidden="true">language</span>
+            <div class="proj-body">
+              <div class="proj-text">
+                <h3>leoonixtech.github.io</h3>
+                <p>This website :O</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Daily tech: my devices -->
+      <section class="panel" id="panel-daily" role="tabpanel" aria-labelledby="tab-daily" data-title="Daily tech">
+        <h2 class="display rise" style="--i:0">Daily tech</h2>
+        <p class="lead rise" style="--i:1">The devices I use every single day.</p>
+
+        <div class="menu-group">
+          <div class="menu-head rise" style="--i:2">Phones</div>
+          <ul class="list">
+            <li class="item rise" style="--i:3">
+              <span class="ico"><span class="ms">smartphone</span></span>
+              <span class="txt"><small class="role">Main phone</small><b>iPhone 18 Pro</b><small>256GB</small></span>
+              <a class="btn" href="https://www.apple.com/iphone/" target="_blank" rel="noopener">Buy<span class="ms">north_east</span></a>
+            </li>
+            <li class="item rise" style="--i:4">
+              <span class="ico"><span class="ms">smartphone</span></span>
+              <span class="txt"><small class="role">2nd phone</small><b>Google Pixel 8a</b></span>
+              <a class="btn tonal" href="https://en.wikipedia.org/wiki/Pixel_8a" target="_blank" rel="noopener">More<span class="ms">north_east</span></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-head rise" style="--i:5">Computers</div>
+          <ul class="list">
+            <li class="item rise" style="--i:6">
+              <span class="ico"><span class="ms">laptop_mac</span></span>
+              <span class="txt"><small class="role">Main laptop</small><b>MacBook Neo</b><small>256GB</small></span>
+              <a class="btn" href="https://www.apple.com/mac/" target="_blank" rel="noopener">Buy<span class="ms">north_east</span></a>
+            </li>
+            <li class="item rise" style="--i:7">
+              <span class="ico"><span class="ms">desktop_mac</span></span>
+              <span class="txt"><small class="role">Desktop computer</small><b>Mac mini M4</b><small>256GB storage &middot; 16GB RAM</small></span>
+              <a class="btn" href="https://www.apple.com/mac-mini/" target="_blank" rel="noopener">Buy<span class="ms">north_east</span></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-head rise" style="--i:8">Wearables</div>
+          <ul class="list">
+            <li class="item rise" style="--i:9">
+              <span class="ico"><span class="ms">watch</span></span>
+              <span class="txt"><small class="role">Watch</small><b>Apple Watch Series 6</b><small>44mm</small></span>
+              <a class="btn tonal" href="https://en.wikipedia.org/wiki/Apple_Watch_Series_6" target="_blank" rel="noopener">More<span class="ms">north_east</span></a>
+            </li>
+            <li class="item rise" style="--i:10">
+              <span class="ico"><span class="ms">earbuds</span></span>
+              <span class="txt"><small class="role">Earbuds</small><b>AirPods 5</b><small>MagSafe</small></span>
+              <a class="btn" href="https://www.apple.com/airpods/" target="_blank" rel="noopener">Buy<span class="ms">north_east</span></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-head rise" style="--i:11">Gaming</div>
+          <ul class="list">
+            <li class="item rise" style="--i:12">
+              <span class="ico"><span class="ms">desktop_windows</span></span>
+              <span class="txt"><small class="role">Gaming PC</small><b>RTX 2060 12GB + Ryzen 5 4500</b><small>16GB RAM &middot; 1TB SSD</small></span>
+              <a class="btn tonal" href="https://www.google.com/search?q=RTX+2060+12GB+Ryzen+5+4500" target="_blank" rel="noopener">More<span class="ms">north_east</span></a>
+            </li>
+            <li class="item rise" style="--i:13">
+              <span class="ico"><span class="ms">stadia_controller</span></span>
+              <span class="txt"><small class="role">Main console</small><b>PS5 Slim</b><small>1TB</small></span>
+              <a class="btn" href="https://www.playstation.com/ps5/" target="_blank" rel="noopener">Buy<span class="ms">north_east</span></a>
+            </li>
+            <li class="item rise" style="--i:14">
+              <span class="ico"><span class="ms">videogame_asset</span></span>
+              <span class="txt"><small class="role">2nd console</small><b>Nintendo Switch 2</b></span>
+              <a class="btn" href="https://www.nintendo.com/us/gaming-systems/switch-2/" target="_blank" rel="noopener">Buy<span class="ms">north_east</span></a>
+            </li>
+            <li class="item rise" style="--i:15">
+              <span class="ico"><svg class="svg-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M6 7H18A2.5 2.5 0 0 1 20.5 9.5H21A2 2 0 0 1 23 11.5V14.6A2 2 0 0 1 21 16.6H16.6C15.6 16.6 15.2 15 14.3 15H9.7C8.8 15 8.4 16.6 7.4 16.6H3A2 2 0 0 1 1 14.6V11.5A2 2 0 0 1 3 9.5H3.5A2.5 2.5 0 0 1 6 7ZM8.35 10.7H15.65A1.15 1.15 0 0 1 15.65 13H8.35A1.15 1.15 0 0 1 8.35 10.7Z"/></svg></span>
+              <span class="txt"><small class="role">VR headset</small><b>Meta Quest 2</b></span>
+              <a class="btn tonal" href="https://en.wikipedia.org/wiki/Meta_Quest_2" target="_blank" rel="noopener">More<span class="ms">north_east</span></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- ───────── Right column ───────── -->
+    <div class="side">
+
+      <section class="card clock-card pop" style="--i:2" aria-label="Clock">
+        <div class="clock-top">
+          <span class="clock-title">Local time</span>
+        </div>
+        <div class="digits" id="digits" aria-live="off">
+          <span id="hh">00</span>
+          <span id="mm">00</span>
+          <span id="ss">00</span>
+        </div>
+      </section>
+
+      <section class="card theme-card pop" style="--i:3" aria-labelledby="themeTitle">
+        <h2 class="card-title" id="themeTitle"><span class="ms">palette</span>Theme</h2>
+
+        <div class="group-label">Mode</div>
+        <div class="segmented" role="radiogroup" aria-label="Mode" data-setting="mode">
+          <button type="button" role="radio" data-value="light"><span class="ms">light_mode</span>Light</button>
+          <button type="button" role="radio" data-value="dark"><span class="ms">dark_mode</span>Dark</button>
+        </div>
+
+        <div class="group-label">Colour</div>
+        <div class="radio-list" role="radiogroup" aria-label="Colour theme" data-setting="color">
+          <button type="button" role="radio" data-value="mono">
+            <span class="swatch mono"></span><span class="txt"><b>Monochrome</b><small>White &amp; dark gray</small></span>
+            <span class="ms check">check_circle</span>
+          </button>
+          <button type="button" role="radio" data-value="purple">
+            <span class="swatch purple"></span><span class="txt"><b>Purple</b><small>Expressive violet</small></span>
+            <span class="ms check">check_circle</span>
+          </button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
